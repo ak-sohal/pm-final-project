@@ -1,17 +1,43 @@
-# Hypothesis & Success Metrics
+# Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md` — part of your submission.
-> Do the lab in the **Module 3 · Exercise Guide** (linked from the Module 3 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
+## Pre-work · Hypothesis check
+- **Role , who you are solving for (from M2):** The Overloaded Delivery Driver. An experienced delivery driver who uses RouteLogic Velocity throughout the working day to manage stops, update delivery statuses, and complete proof of delivery.
+- **Goal , what this user is ultimately trying to achieve:** Complete deliveries quickly and accurately with minimal administrative effort, allowing him to focus on driving and handling packages.
+- **Friction / moment of misery , the specific pain blocking their goal:** Marking a delivery requires three screens and multiple taps, even when he is standing in the rain with a package in one hand. The frustration is severe enough that he has abandoned the intended workflow and started texting his dispatcher instead.
+- **Current workaround , the external tool or manual process they rely on (M2):** Text messages to the dispatcher: The driver reports a delivery by text instead of tapping through three screens (UXR-01).
+WhatsApp group: The dispatcher says the team keeps one as "the real system" (UXR-02). That quote is from a dispatcher, so I'm assuming drivers use the group too.
+Paper manifest: Five of seven drivers in the focus group carry one in case the app dies (UXR-12).
+Morning route screenshots: A rural driver screenshots the route every day because the stop list won't load offline (UXR-06).
+Phone calls to the office: After a crash, a driver had the stops read out to them, which cost about twenty minutes (UXR-03).
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** We must solve enterprise customer churn and declining market competitiveness by addressing frontline coordinators' frustration with complex workflows, administrative burden, and the need to rely on manual workarounds to get their jobs done.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** For Frontline logistics coordinators, we will deliver faster, simpler workflows that reduce administrative effort and improve operational productivity because enterprise customers are increasingly switching to leaner competitors, making it urgent to restore user trust and protect market share.
 
-## Finalized product hypothesis
+## Read your data snapshots
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** Yes. The data shows a clear mismatch between the product's functional breadth and frontline users' actual needs.
+- Drivers concentrate on three core features: Live Dispatch Board (88%), Route Optimizer (72%), and Compliance Checklist (64%).
+- Financial Reporting (3%) and Shift Scheduling (15%) have very limited driver adoption.
+- AI Predictive ETAs, despite being a headline investment, reaches only 11% of drivers.
+This reinforces Diego's frustration: frontline employees need a fast, simple tool for everyday delivery tasks, not an increasingly complicated interface filled with features they rarely use.
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+Also, there is a meaningful adoption gap in Shift Scheduling Module. Only 42% of coordinators use Shift Scheduling, compared with 79% of managers.
 
-## Success metrics
+This suggests that a feature with strong management adoption is not translating into equivalent coordinator engagement.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** Yes. The workflow data strongly reinforces the manual-workaround problem identified in our research. It shows that the friction is not just about individual clicks; the entire operational workflow becomes increasingly difficult to complete.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** The CSAT cell that most directly maps to Diego's frustration is Drivers × Scheduling (1.9/5.0). However, Drivers × Compliance (2.8/5.0) is also relevant to the broader administrative-burden problem.
+Drivers are particularly dissatisfied with scheduling functionality, reinforcing the broader experience of unnecessary complexity and tools that do not support their everyday work.
 
-| Metric | Type | Target | Why it matters |
-|---|---|---|---|
-| _North-star_ | | _____ | _____ |
-| _Leading indicator_ | | _____ | _____ |
-| _Guardrail_ | | _____ | _____ |
+## Step 3 · Craft your hypothesis
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** Diego (UXR-01): "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead." BUG-2055 confirms three taps across three screens, identifying this as a high-severity frontline complaint.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** Feature adoption: Drivers use core dispatch features heavily (88% Live Dispatch Board, 72% Route Optimizer), but only 11% use AI Predictive ETAs. 
+Workflow efficiency: Compliance checks take 14.6 minutes versus a 3-minute benchmark. 
+Account health: Coordinator NPS declined from +18 to −12, a 30-point drop. Four of five accounts cite complexity as a churn reason. Manual workaround time increased from approximately 9 to 31 minutes daily.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** The Overloaded Delivery Driver (Diego). Role: Experienced delivery driver using RouteLogic to manage stops and complete deliveries. Goal: Complete deliveries quickly and accurately with minimal administration. Friction: A three-screen delivery-completion process is impractical in real-world conditions, causing him to abandon the workflow and text his dispatcher instead.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Frontline drivers face unnecessary interaction complexity when completing deliveries, forcing them to abandon digital workflows and rely on manual communication that fragments operational data and reduces productivity.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Increase frontline adoption of core workflows, reduce reliance on external messaging and manual workarounds, and improve enterprise customer retention by restoring confidence in RouteLogic's everyday operational value.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Successful in-app delivery completion rate: Percentage of completed deliveries recorded directly in RouteLogic without external dispatcher intervention. This measures whether drivers are returning to the intended workflow.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Core delivery-status accuracy: Maintain or improve the accuracy of delivery completion records and dispatcher visibility. Simplicity must not come at the expense of operational reliability or data integrity.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** Run an 8-week controlled pilot with baseline and weekly measurements. Scale if in-app completion improves by at least 15%, dispatcher intervention declines, and status accuracy does not deteriorate. Pivot if adoption improves but accuracy or reliability worsens. Kill or fundamentally reconsider the initiative if there is no meaningful improvement after 8 weeks.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on qualitative evidence that Diego, an experienced delivery driver, abandons RouteLogic’s three-screen delivery-completion process and texts his dispatcher instead, and quantitative evidence that daily time lost to manual workarounds has increased from **9 to 31 minutes**, I believe that simplifying the delivery-completion workflow for the **Overloaded Delivery Driver** will **increase in-app delivery completion and reduce reliance on manual dispatcher communication**, as measured by a **15-percentage-point increase in the successful in-app delivery-completion rate**. I will protect **delivery-status accuracy and proof-of-delivery completion**, and make a **go/no-go decision after an 8-week pilot**.
