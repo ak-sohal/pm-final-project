@@ -11,7 +11,7 @@
 ## Scoring
 | Feature | Value | Effort | Quadrant | Decision | Rationale |
 |---|---|---|---|---|---|
-| B1 One-Click Compliance Checklist | 2 | 2 | Fill-In | Later | Reduces coordinator administration, but does not solve the driver's three-screen delivery-completion problem. |
+| B1 One-Click Compliance Checklist | 5 | 1 | Quick Win | Now | Reduces coordinator administration, but does not solve the driver's three-screen delivery-completion problem. |
 | B2 Smart Daily Report Auto-Fill | 1 | 4 | Time Sinker | Cut | AI report automation has little connection to in-app delivery completion and introduces complexity and validation work. |
 | B3 Shift Handoff Wizard | 2 | 3 | Time Sinker | Cut | Saves coordinator time, but does not directly help drivers record completed deliveries. |
 | B4 Mobile-First Coordinator Dashboard | 2 | 4 | Time Sinker | Cut | Improves coordinator access to dispatch information, but spends substantial effort outside the primary driver's workflow. |
@@ -24,13 +24,12 @@
 
 ## Roadmap
 ### NOW, Pilot (4 weeks, 3 accounts)
-- _(none)_
+- **B1 One-Click Compliance Checklist**, Reduces coordinator administration, but does not solve the driver's three-screen delivery-completion problem.
 
 ### NEXT, GA Release (weeks 5-8)
 - _(none)_
 
 ### LATER, backlog
-- **B1 One-Click Compliance Checklist**, Reduces coordinator administration, but does not solve the driver's three-screen delivery-completion problem.
 - **B5 Step Progress Indicator**, Cheap to implement, but showing progress does not remove the unnecessary screens or taps involved in marking a delivery complete.
 - **B6 Driver Alert Notifications**, Could improve awareness of route changes and protect dispatcher visibility, but does not directly simplify delivery completion.
 - **B9 Compliance Audit Trail Export**, Supports regulatory reporting, but does not improve the driver's everyday delivery-completion experience.
